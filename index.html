@@ -7,8 +7,8 @@
 <meta name="description" content="Free reasoning and intelligence practice tests with instant, complete results. No sign-up, no payment.">
 <meta name="theme-color" content="#0b1030">
 <script>if(/^https?:/.test(location.protocol)){var l=document.createElement("link");l.rel="manifest";l.href="manifest.webmanifest";document.head.appendChild(l)}</script>
-<link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="4-icon-192.png">
+<link rel="apple-touch-icon" href="4-icon-192.png">
 <style>:root{--bg:#f5f6fc;--bg2:#ffffff;--card:#ffffff;--text:#121733;--muted:#5b6385;--line:#dfe3f3;--p:#5b5bf0;--p2:#8b5cf6;--e:#2f7bff;--ok:#12a36b;--bad:#e0445a;--warn:#e69a1e;--shadow:0 10px 30px rgba(40,50,120,.10);--glow:radial-gradient(60% 50% at 80% 0%,rgba(139,92,246,.18),transparent),radial-gradient(50% 40% at 0% 20%,rgba(47,123,255,.15),transparent)}
 [data-theme=dark]{--bg:#070b22;--bg2:#0c1232;--card:#111845;--text:#eef0ff;--muted:#a3abd6;--line:#232c63;--p:#7c7cff;--p2:#a78bfa;--e:#4d9bff;--ok:#2fd69b;--bad:#ff6b83;--warn:#ffc15a;--shadow:0 12px 36px rgba(0,0,10,.45);--glow:radial-gradient(60% 50% at 80% 0%,rgba(139,92,246,.30),transparent),radial-gradient(50% 40% at 0% 20%,rgba(47,123,255,.22),transparent)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -939,7 +939,17 @@ let run = null, timerH = null, memH = null, toastH = null;
 
 function applyEnv() { document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr'; document.documentElement.dataset.theme = theme; document.title = lang === 'ar' ? 'IQ Master | اختبارات استدلال مجانية' : 'IQ Master | Free reasoning tests'; }
 function toast(m) { clearTimeout(toastH); document.querySelectorAll('.toast').forEach(e => e.remove()); const d = document.createElement('div'); d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = m; document.body.appendChild(d); toastH = setTimeout(() => d.remove(), 2600); }
-const route = () => { const h = location.hash.replace(/^#\/?/, ''); return h.split('/').filter(Boolean); };
+const ROUTES = ['tests', 'test', 'run', 'results', 'history', 'about', 'profile', 'admin', 'settings', 'review'];
+// a device with no saved IQ Master data yet: a first-time visitor following a shared link
+const freshDevice = () => Object.keys(localStorage).filter(k => k.indexOf('iq_') === 0).length === 0;
+const route = () => {
+  let h = location.hash.replace(/^#!?\/?/, '').replace(/:~:.*$/, ''); // tolerate #, #/, #! and browser text fragments
+  let seg = h.split('/').filter(Boolean);
+  if (seg.length && /^(\d+-)?index\.html?$/i.test(seg[0])) seg = [];            // a path artifact, not a page
+  if (seg.length && ROUTES.indexOf(seg[0]) < 0 && freshDevice()) seg = [];      // unknown page on a fresh device -> home
+  if (!seg.length && location.hash && location.hash !== '#/' && location.hash !== '#') { try { history.replaceState(null, '', location.pathname + location.search + '#/'); } catch (e) {} }
+  return seg;
+};
 const go = h => { location.hash = h; };
 
 /* ---------- layout ---------- */
