@@ -1100,7 +1100,7 @@ const route = () => {
   let h = location.hash.replace(/^#!?\/?/, '').replace(/:~:.*$/, ''); // tolerate #, #/, #! and browser text fragments
   let seg = h.split('/').filter(Boolean);
   if (seg.length && /^(\d+-)?index\.html?$/i.test(seg[0])) seg = [];            // a path artifact, not a page
-  if (seg.length && ROUTES.indexOf(seg[0]) < 0 && freshDevice()) seg = [];      // unknown page on a fresh device -> home
+  if (seg.length && ROUTES.indexOf(seg[0]) < 0) seg = [];      // unknown page on a fresh device -> home
   if (!seg.length && location.hash && location.hash !== '#/' && location.hash !== '#') { try { history.replaceState(null, '', location.pathname + location.search + '#/'); } catch (e) {} }
   return seg;
 };
@@ -1177,7 +1177,7 @@ function pageTests(cat) {
   bindResume();
 }
 function pageIntro(id) {
-  const td = B.TESTS.find(x => x.id === id); if (!td) return page404();
+  const td = B.TESTS.find(x => x.id === id); if (!td) { go('/'); return; }
   let timed = true; const hasMem = td.cat === 'memory' || td.cat === 'mixed' && false;
   const draw = () => shell('tests', `<div class="wrap"><div class="intro"><button class="crumb" id="bk">${ic('back')} ${t('back')}</button>${cico(td.cat)}<h1>${esc(L(td.title))}</h1><p style="color:var(--muted)">${esc(L(td.desc))} · ${t('cat_' + td.cat)}</p>
   <div class="facts"><div class="fact"><b>${td.n}</b><span>${qWord(td.n)}</span></div><div class="fact"><b>${timed ? td.minutes : '∞'}</b><span>${timed ? t('minutes') : t('no_limit')}</span></div><div class="fact"><b>${t('d' + td.diff)}</b><span>${t('diff')}</span></div><div class="fact"><b>${timed ? t('timed') : t('untimed')}</b><span>${t('mode')}</span></div></div>
@@ -1274,7 +1274,7 @@ function finish(auto) {
   if (auto) toast(t('time_up')); go('/results/' + att.id);
 }
 function pageResults(id) {
-  const a = LS.get('iq_history', []).find(x => x.id === id); if (!a) return page404();
+  const a = LS.get('iq_history', []).find(x => x.id === id); if (!a) { go('/'); return; }
   const td = B.TESTS.find(x => x.id === a.testId);
   const qs = a.qids.map(i => B.byId(i, allCustom())).filter(Boolean);
   const ctx = { t, L, esc, lang }, hist = LS.get('iq_history', []); const an = IQReport.analyze(a, qs, hist, ctx);
