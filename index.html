@@ -177,7 +177,7 @@ en: {
  intro_instr:'Instructions', instr1:'Questions appear one at a time. Pick the best answer.', instr2:'You can go back, change answers and review unanswered questions before submitting.', instr3:'Your progress is saved automatically on this device.', instr_mem:'In memory questions the content is shown briefly, then hidden. Watch closely.',
  timed:'Timed', untimed:'Untimed', mode:'Mode', time_limit:'Time limit', no_limit:'No limit',
  question:'Question', of:'of', prev:'Previous', next:'Next', review:'Review', submit:'Submit test', answered:'answered', unanswered:'unanswered', flag:'Flag',
- confirm_submit:'Submit your test?', confirm_unans:'You have {n} unanswered question(s).', keep_going:'Keep working', yes_submit:'Submit now', exit_test:'Exit test', exit_confirm:'Leave this test? Your progress is saved and you can resume later.', leave:'Leave', stay:'Stay',
+ confirm_submit:'Submit your test?', confirm_unans:'You have {n} unanswered {q}.', keep_going:'Keep working', yes_submit:'Submit now', exit_test:'Exit test', exit_confirm:'Leave this test? Your progress is saved and you can resume later.', leave:'Leave', stay:'Stay',
  memorize:'Memorize this', hidden_now:'Hidden. Choose your answer.', memory_gone:'The memory content is hidden. Choose your answer.', time_up:'Time is up. Your test was submitted.',
  res_title:'Your results', res_note_title:'How to read this', res_note:'This is an informal reasoning assessment from a short test. It is not a certified IQ score and not a diagnosis. Use it to see patterns in your thinking and to practice.',
  correct:'Correct', incorrect:'Incorrect', skipped:'Unanswered', accuracy:'Accuracy', time_taken:'Time taken', weighted:'Difficulty-weighted score', by_cat:'Performance by category', your_answer:'Your answer', right_answer:'Correct answer', explanation:'Explanation', retake:'Retake', explore:'Explore other tests', all_review:'Review every question', only_wrong:'Wrong and skipped only', no_answer:'No answer',
@@ -209,7 +209,7 @@ ar: {
  intro_instr:'التعليمات', instr1:'تظهر الأسئلة واحداً تلو الآخر. اختر أفضل إجابة.', instr2:'يمكنك الرجوع وتغيير إجاباتك ومراجعة الأسئلة غير المجابة قبل التسليم.', instr3:'يُحفظ تقدمك تلقائياً على هذا الجهاز.', instr_mem:'في أسئلة الذاكرة يظهر المحتوى لثوانٍ ثم يختفي. ركز جيداً.',
  timed:'بوقت', untimed:'بدون وقت', mode:'النمط', time_limit:'الوقت المحدد', no_limit:'بلا حد',
  question:'السؤال', of:'من', prev:'السابق', next:'التالي', review:'مراجعة', submit:'تسليم الاختبار', answered:'مجاب', unanswered:'غير مجاب', flag:'علّم',
- confirm_submit:'تسليم الاختبار؟', confirm_unans:'لديك {n} سؤال بدون إجابة.', keep_going:'أكمل العمل', yes_submit:'سلّم الآن', exit_test:'خروج', exit_confirm:'مغادرة الاختبار؟ تقدمك محفوظ ويمكنك المتابعة لاحقاً.', leave:'مغادرة', stay:'البقاء',
+ confirm_submit:'تسليم الاختبار؟', confirm_unans:'لديك {n} {q} بدون إجابة.', keep_going:'أكمل العمل', yes_submit:'سلّم الآن', exit_test:'خروج', exit_confirm:'مغادرة الاختبار؟ تقدمك محفوظ ويمكنك المتابعة لاحقاً.', leave:'مغادرة', stay:'البقاء',
  memorize:'احفظ هذا', hidden_now:'اختفى المحتوى. اختر إجابتك.', memory_gone:'محتوى الذاكرة مخفي. اختر إجابتك.', time_up:'انتهى الوقت. تم تسليم اختبارك.',
  res_title:'نتائجك', res_note_title:'كيف تقرأ هذه النتيجة', res_note:'هذا تقييم استدلال غير رسمي من اختبار قصير. ليس درجة IQ معتمدة وليس تشخيصاً. استخدمه لتلاحظ أنماط تفكيرك وللتدرب.',
  correct:'صحيح', incorrect:'خطأ', skipped:'بدون إجابة', accuracy:'الدقة', time_taken:'الوقت المستغرق', weighted:'الدرجة المرجّحة بالصعوبة', by_cat:'الأداء حسب القسم', your_answer:'إجابتك', right_answer:'الإجابة الصحيحة', explanation:'الشرح', retake:'أعد الاختبار', explore:'استكشف اختبارات أخرى', all_review:'مراجعة كل الأسئلة', only_wrong:'الخطأ وغير المجاب فقط', no_answer:'بدون إجابة',
@@ -220,6 +220,7 @@ ar: {
  contact:'contact@iqmaster.app', scrolltop:'للأعلى', menu:'القائمة', close:'إغلاق', share_soon:'المشاركة وPDF تأتي في المرحلة الرابعة.'
 }};
 Object.assign(I18N.en, {
+ indicative:'Indicative only', indicative_note:'fewer than 4 questions, so this is a hint, not a verdict', legacy_review:'This result was saved before an update to the question bank. The score is unchanged; the per-question review below may not match what you saw.', sub_attention:'Attention', day_one:'day', day_two:'days', day_few:'days', day_many:'days', q_one:'question', q_two:'questions', q_few:'questions', q_many:'questions', pat_skip1:'You left one question unanswered. Unanswered counts as zero, so a careful guess is usually better.', 
  nav_settings:'Settings', nav_review:'Question review', settings_title:'Settings', ai_title:'AI question generator', 
  ai_intro:'Optional. The built-in question bank works without any AI. If you add an API key, the app can ask an AI model to write new questions. Every AI question is checked by code, then solved a second time by the AI without seeing the answer key, and it only reaches your tests after you approve it.',
  ai_need_key:'AI is off. Add a key below to turn it on.', ai_on:'AI is configured.', provider:'Provider', endpoint:'Endpoint', model:'Model', api_key:'API key', key_hint:'Paste your key', save:'Save', test_conn:'Test connection', testing:'Testing...', conn_ok:'Connection works. Reply:', conn_fail:'Connection failed:', saved:'Saved', remove_key:'Remove key', key_removed:'Key removed',
@@ -235,6 +236,7 @@ Object.assign(I18N.en, {
  report_title:'IQ Master report', rep_page:'Page', rep_generated:'Generated on this device. Informal assessment, not a certified IQ score.'
 });
 Object.assign(I18N.ar, {
+ indicative:'إشارة تقريبية فقط', indicative_note:'أقل من 4 أسئلة، فهذه إشارة وليست حكماً', legacy_review:'حُفظت هذه النتيجة قبل تحديث بنك الأسئلة. الدرجة كما هي، لكن مراجعة الأسئلة بالأسفل قد تختلف عما رأيته.', sub_attention:'انتباه', day_one:'يوم', day_two:'يومان', day_few:'أيام', day_many:'يوماً', q_one:'سؤال', q_two:'سؤالان', q_few:'أسئلة', q_many:'سؤالاً', pat_skip1:'تركت سؤالاً واحداً بدون إجابة. السؤال بدون إجابة يحسب صفراً، فالتخمين المدروس غالباً أفضل.', 
  nav_settings:'الإعدادات', nav_review:'مراجعة الأسئلة', settings_title:'الإعدادات', ai_title:'مولّد الأسئلة بالذكاء الاصطناعي',
  ai_intro:'اختياري. بنك الأسئلة المدمج يعمل بدون أي ذكاء اصطناعي. إذا أضفت مفتاح API يمكن للتطبيق أن يطلب من نموذج ذكاء اصطناعي كتابة أسئلة جديدة. كل سؤال يُفحص بالكود، ثم يحلّه الذكاء الاصطناعي مرة ثانية دون أن يرى الإجابة، ولا يدخل اختباراتك إلا بعد موافقتك.', 
  ai_need_key:'الذكاء الاصطناعي متوقف. أضف مفتاحاً بالأسفل لتشغيله.', ai_on:'الذكاء الاصطناعي مُعدّ.', provider:'المزوّد', endpoint:'عنوان الخدمة', model:'النموذج', api_key:'مفتاح API', key_hint:'الصق المفتاح', save:'حفظ', test_conn:'اختبار الاتصال', testing:'جارٍ الاختبار...', conn_ok:'الاتصال يعمل. الرد:', conn_fail:'فشل الاتصال:', saved:'تم الحفظ', remove_key:'حذف المفتاح', key_removed:'تم حذف المفتاح',
@@ -358,7 +360,10 @@ Object.assign(I18N.ar, {
   const akey = a => [a.shape, a.size, a.fill, a.rot].join('|');
   function matrixQ(diff, seed) {
     const r = rng(seed);
-    const sh = shuffle(r, SHAPES.slice(0, diff >= 3 ? 6 : 5)).slice(0, 3);
+    // a turned circle or square looks the same, so shapes that cannot show a rotation are left out
+    // as soon as rotation is one of the rules (difficulty 3 and up)
+    const shPool = diff >= 4 ? ['triangle', 'pentagon', 'star'] : diff === 3 ? ['triangle', 'pentagon', 'star', 'square', 'diamond'] : SHAPES.slice(0, 5);
+    const sh = shuffle(r, shPool).slice(0, 3);
     const sizeOrder = shuffle(r, [0, 1, 2]), fillOrder = shuffle(r, [0, 1, 2]);
     const rotStep = [0, 0, 30, 45][diff - 1] || 0, rotShift = ri(r, 0, 2);
     const grid = [];
@@ -391,12 +396,15 @@ Object.assign(I18N.ar, {
   const ck = c => JSON.stringify(norm(c));
   function drawPiece(c, tint) { const n = norm(c), s = 22, w = Math.max(...n.map(p => p[0])) + 1, h = Math.max(...n.map(p => p[1])) + 1, W = 5 * s, ox = (W - w * s) / 2, oy = (W - h * s) / 2; return `<svg viewBox="0 0 ${W} ${W}" role="img">${n.map(([x, y]) => `<rect x="${ox + x * s + 1}" y="${oy + y * s + 1}" width="${s - 2}" height="${s - 2}" rx="4" fill="currentColor" ${tint ? 'opacity=".95"' : ''}/>`).join('')}</svg>`; }
   function spatialQ(diff, seed) {
-    const r = rng(seed); const names = diff <= 1 ? ['L4', 'S4'] : diff === 2 ? ['L4', 'S4', 'L', 'P'] : Object.keys(PIECES);
+    const r = rng(seed); const names = diff <= 1 ? ['L4', 'S4'] : diff === 2 ? ['L4', 'S4', 'L', 'P'] : diff === 3 ? ['L', 'P', 'Y', 'N'] : ['F', 'N', 'Z', 'Y', 'S4'];
     const name = names[ri(r, 0, names.length - 1)]; let base = PIECES[name]; for (let i = ri(r, 0, 3); i > 0; i--) base = rot90(base);
     const rots = [base]; for (let i = 0; i < 3; i++) rots.push(rot90(rots[i]));
     const m = mirror(base); const mrots = [m]; for (let i = 0; i < 3; i++) mrots.push(rot90(mrots[i]));
     const rotKeys = new Set(rots.map(ck)); if (mrots.some(x => rotKeys.has(ck(x)))) return spatialQ(diff, seed + 104729); // piece not chiral
-    const correct = rots[ri(r, 1, 3)]; const uniqW = []; const sk = new Set(); shuffle(r, mrots).forEach(x => { if (!sk.has(ck(x)) && uniqW.length < 3) { sk.add(ck(x)); uniqW.push(x); } });
+    const k = ri(r, 1, 3); const correct = rots[k];
+    // difficulty 4 offers the mirror images whose orientation is closest to the correct rotation: hardest to tell apart
+    const order = diff >= 4 ? [k, (k + 1) % 4, (k + 3) % 4, (k + 2) % 4].map(i => mrots[i]) : shuffle(r, mrots);
+    const uniqW = []; const sk = new Set(); order.forEach(x => { if (!sk.has(ck(x)) && uniqW.length < 3) { sk.add(ck(x)); uniqW.push(x); } });
     const q = { id: `spa-${diff}-${seed}`, cat: 'spatial', diff, type: 'choice', prompt: T('Which option is the same shape turned (rotated), not flipped like a mirror?', 'أي خيار هو نفس الشكل بعد تدويره، وليس قلبه كما في المرآة؟'), body: { svg: drawPiece(base) }, explain: T('Rotating keeps the shape the same. The other options are mirror images, and a mirror image can never be matched by rotation alone.', 'التدوير يحافظ على الشكل نفسه. الخيارات الأخرى صور مرآة، وصورة المرآة لا تتطابق بالتدوير وحده.'), optionLayout: 'grid' };
     return finish(r, q, { svg: drawPiece(correct) }, uniqW.map(x => ({ svg: drawPiece(x) })));
   }
@@ -423,7 +431,7 @@ Object.assign(I18N.ar, {
     for (let i = 0; i < len; i++) { if (r() < 0.2) { out.push(tgt); c++; } else { let l; do { l = letters[ri(r, 0, letters.length - 1)]; } while (l === tgt); out.push(l); } }
     if (c < 2) { out[3] = tgt; out[len - 4] = tgt; c = out.filter(x => x === tgt).length; }
     const ws = new Set(); [c - 1, c + 1, c + 2, c - 2, c + 3].forEach(x => { if (x >= 0 && x !== c && ws.size < 3) ws.add(x); });
-    const q = { id: `att-${diff}-${seed}`, cat: 'memory', diff, type: 'choice', prompt: T(`How many times does the letter ${tgt} appear?`, `كم مرة يظهر الحرف ${tgt} ؟`), body: { text: out.join(' '), mono: true, ltr: true }, explain: T(`Counting carefully gives ${c}.`, `العد بعناية يعطي ${c}.`) };
+    const q = { id: `att-${diff}-${seed}`, cat: 'memory', sub: 'attention', diff, type: 'choice', prompt: T(`How many times does the letter ${tgt} appear?`, `كم مرة يظهر الحرف ${tgt} ؟`), body: { text: out.join(' '), mono: true, ltr: true }, explain: T(`Counting carefully gives ${c}.`, `العد بعناية يعطي ${c}.`) };
     return finish(r, q, { t: String(c) }, [...ws].map(x => ({ t: String(x) })));
   }
 
@@ -455,6 +463,62 @@ Object.assign(I18N.ar, {
   (function () { const q = AUTHORED.find(x => x.id === 'l-puz-2'); q.options = ['Monday', 'Tuesday', 'Wednesday', 'Thursday'].map((e, i) => ({ t: { en: e, ar: ['الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس'][i] } })); q.answer = 0; q.explain = T('Day after tomorrow is Saturday, so today is Thursday. Three days before Thursday is Monday.', 'بعد غد السبت، إذن اليوم الخميس. قبل ثلاثة أيام من الخميس هو الاثنين.'); })();
   AUTHORED.forEach(q => { q.options.forEach((o, i) => { if (typeof o.t === 'object') { o.t = o.t; } }); });
 
+  /* ---------- added verbal items: synonyms, antonyms, analogies, odd one out, reading, word meaning ---------- */
+  const VERBAL2 = [
+    AO('v-syn-2', 'verbal', 1, 'Which word means almost the same as "happy"?', 'أي كلمة قريبة في المعنى من "سعيد"؟', ['Glad', 'Sad', 'Angry', 'Tired'], ['مسرور', 'حزين', 'غاضب', 'متعب'], 0, 'Happy and glad both mean pleased.', 'سعيد ومسرور تعنيان راضياً ومبتهجاً.'),
+    AO('v-syn-3', 'verbal', 1, 'Which word means almost the same as "begin"?', 'أي كلمة قريبة في المعنى من "يبدأ"؟', ['Start', 'Finish', 'Close', 'Rest'], ['يبدأ', 'ينتهي', 'يغلق', 'يستريح'], 0, 'To begin is to start.', 'يبدأ معناها يشرع في الشيء.'),
+    AO('v-syn-4', 'verbal', 2, 'Which word means almost the same as "rapid"?', 'أي كلمة قريبة في المعنى من "سريع"؟', ['Quick', 'Heavy', 'Quiet', 'Rare'], ['سريع', 'ثقيل', 'هادئ', 'نادر'], 0, 'Rapid and quick both mean fast.', 'سريع تعني السرعة نفسها.'),
+    AO('v-syn-5', 'verbal', 2, 'Which word means almost the same as "purchase"?', 'أي كلمة قريبة في المعنى من "يشتري"؟', ['Buy', 'Sell', 'Borrow', 'Lend'], ['يشتري', 'يبيع', 'يستعير', 'يقرض'], 0, 'To purchase is to buy.', 'يشتري معناها يحصل على شيء بثمن.'),
+    AO('v-syn-6', 'verbal', 3, 'Which word means almost the same as "obtain"?', 'أي كلمة قريبة في المعنى من "يحصل على"؟', ['Acquire', 'Lose', 'Refuse', 'Hide'], ['يحصل على', 'يفقد', 'يرفض', 'يخفي'], 0, 'To obtain is to acquire something.', 'يحصل على معناها ينال الشيء.'),
+    AO('v-syn-7', 'verbal', 3, 'Which word means almost the same as "vacant"?', 'أي كلمة قريبة في المعنى من "فارغ"؟', ['Empty', 'Crowded', 'Noisy', 'Clean'], ['فارغ', 'مزدحم', 'صاخب', 'نظيف'], 0, 'A vacant room is an empty one.', 'المكان الفارغ هو الخالي.'),
+    AO('v-syn-8', 'verbal', 4, 'Which word means almost the same as "candid"?', 'أي كلمة قريبة في المعنى من "صريح"؟', ['Frank', 'Polite', 'Cautious', 'Silent'], ['صريح', 'مهذب', 'حذر', 'صامت'], 0, 'Candid and frank both mean open and honest.', 'صريح تعني واضحاً وصادقاً.'),
+    AO('v-syn-9', 'verbal', 4, 'Which word means almost the same as "meticulous"?', 'أي كلمة قريبة في المعنى من "بالغ الدقة"؟', ['Careful', 'Careless', 'Rushed', 'Lucky'], ['بالغ الدقة', 'مهمل', 'متسرع', 'محظوظ'], 0, 'Meticulous means very careful about detail.', 'بالغ الدقة يعني شديد العناية بالتفاصيل.'),
+    AO('v-ant-2', 'verbal', 2, 'Which word is opposite to "expand"?', 'أي كلمة عكس "يتوسع"؟', ['Shrink', 'Grow', 'Stretch', 'Widen'], ['ينكمش', 'ينمو', 'يمتد', 'يتسع'], 0, 'To expand is to get bigger, to shrink is to get smaller.', 'يتوسع يعني يكبر، وينكمش يعني يصغر.'),
+    AO('v-ant-3', 'verbal', 2, 'Which word is opposite to "ancient"?', 'أي كلمة عكس "قديم"؟', ['Modern', 'Old', 'Historic', 'Ruined'], ['حديث', 'عتيق', 'تاريخي', 'مهدوم'], 0, 'Ancient means very old, modern means of today.', 'القديم عكس الحديث.'),
+    AO('v-ant-4', 'verbal', 3, 'Which word is opposite to "generous"?', 'أي كلمة عكس "كريم"؟', ['Stingy', 'Kind', 'Wealthy', 'Helpful'], ['بخيل', 'طيب', 'ثري', 'مساعد'], 0, 'A generous person gives, a stingy one holds back.', 'الكريم يعطي والبخيل يمنع.'),
+    AO('v-ant-5', 'verbal', 3, 'Which word is opposite to "victory"?', 'أي كلمة عكس "نصر"؟', ['Defeat', 'Battle', 'Win', 'Tie'], ['هزيمة', 'معركة', 'فوز', 'تعادل'], 0, 'A victory is a win, a defeat is a loss.', 'النصر فوز والهزيمة خسارة.'),
+    AO('v-ant-6', 'verbal', 4, 'Which word is opposite to "temporary"?', 'أي كلمة عكس "مؤقت"؟', ['Permanent', 'Brief', 'Short', 'Recent'], ['دائم', 'قصير', 'وجيز', 'حديث'], 0, 'Temporary lasts a short time, permanent lasts.', 'المؤقت يزول والدائم يبقى.'),
+    AO('v-ant-7', 'verbal', 4, 'Which word is opposite to "reluctant"?', 'أي كلمة عكس "متردد"؟', ['Willing', 'Hesitant', 'Unsure', 'Slow'], ['راغب', 'متحفظ', 'غير متأكد', 'بطيء'], 0, 'Reluctant means unwilling, willing is its opposite.', 'المتردد لا يريد، والراغب يريد.'),
+    AO('v-an-6', 'verbal', 2, 'Sun is to day as moon is to ?', 'الشمس بالنسبة للنهار كالقمر بالنسبة إلى ؟', ['Night', 'Sky', 'Star', 'Light'], ['الليل', 'السماء', 'نجم', 'نور'], 0, 'The sun lights the day, the moon lights the night.', 'الشمس تضيء النهار والقمر يضيء الليل.'),
+    AO('v-an-7', 'verbal', 2, 'Teacher is to student as doctor is to ?', 'المعلم بالنسبة للطالب كالطبيب بالنسبة إلى ؟', ['Patient', 'Nurse', 'Hospital', 'Medicine'], ['المريض', 'ممرضة', 'مستشفى', 'دواء'], 0, 'Each one serves the person in the pair.', 'كل منهما يخدم الشخص المقابل.'),
+    AO('v-an-8', 'verbal', 3, 'Seed is to tree as egg is to ?', 'البذرة بالنسبة للشجرة كالبيضة بالنسبة إلى ؟', ['Bird', 'Shell', 'Nest', 'Feather'], ['طائر', 'قشرة', 'عش', 'ريشة'], 0, 'A seed grows into a tree, an egg hatches into a bird.', 'البذرة تصير شجرة والبيضة تصير طائراً.'),
+    AO('v-an-9', 'verbal', 3, 'Author is to book as composer is to ?', 'المؤلف بالنسبة للكتاب كالملحن بالنسبة إلى ؟', ['Symphony', 'Piano', 'Concert', 'Audience'], ['سيمفونية', 'بيانو', 'حفل', 'جمهور'], 0, 'Each one creates the work in the pair.', 'كل منهما يبدع العمل المقابل.'),
+    AO('v-an-10', 'verbal', 4, 'Water is to thirst as food is to ?', 'الماء بالنسبة للعطش كالطعام بالنسبة إلى ؟', ['Hunger', 'Taste', 'Plate', 'Kitchen'], ['الجوع', 'الطعم', 'طبق', 'مطبخ'], 0, 'Water removes thirst, food removes hunger.', 'الماء يزيل العطش والطعام يزيل الجوع.'),
+    AO('v-an-11', 'verbal', 4, 'Compass is to direction as thermometer is to ?', 'البوصلة بالنسبة للاتجاه كالترمومتر بالنسبة إلى ؟', ['Temperature', 'Weather', 'Glass', 'Mercury'], ['درجة الحرارة', 'الطقس', 'زجاج', 'زئبق'], 0, 'Each instrument measures the second word.', 'كل جهاز يقيس الكلمة الثانية.'),
+    AO('v-odd-4', 'verbal', 2, 'Which one does not belong?', 'أي كلمة لا تنتمي للمجموعة؟', ['Sparrow', 'Eagle', 'Bat', 'Pigeon'], ['عصفور', 'نسر', 'خفاش', 'حمامة'], 2, 'A bat is a mammal. The others are birds.', 'الخفاش من الثدييات والباقي طيور.'),
+    AO('v-odd-5', 'verbal', 3, 'Which one does not belong?', 'أي كلمة لا تنتمي للمجموعة؟', ['Copper', 'Iron', 'Wood', 'Zinc'], ['نحاس', 'حديد', 'خشب', 'زنك'], 2, 'Wood is not a metal.', 'الخشب ليس معدناً.'),
+    AO('v-odd-6', 'verbal', 3, 'Which one does not belong?', 'أي كلمة لا تنتمي للمجموعة؟', ['Second', 'Minute', 'Hour', 'Metre'], ['ثانية', 'دقيقة', 'ساعة', 'متر'], 3, 'A metre measures length. The others measure time.', 'المتر يقيس الطول والباقي يقيس الوقت.'),
+    AO('v-odd-7', 'verbal', 4, 'Which one does not belong?', 'أي كلمة لا تنتمي للمجموعة؟', ['Rectangle', 'Rhombus', 'Trapezoid', 'Cylinder'], ['مستطيل', 'معين', 'شبه منحرف', 'أسطوانة'], 3, 'A cylinder is a 3D solid. The others are flat shapes.', 'الأسطوانة مجسم ثلاثي الأبعاد والباقي أشكال مسطحة.'),
+    AO('v-rc-2', 'verbal', 2, 'Omar leaves home at 7:30 and walks 20 minutes to the bus stop. The bus ride takes 35 minutes. What time does he arrive?', 'يخرج عمر من البيت الساعة 7:30 ويسير 20 دقيقة إلى موقف الباص. تستغرق رحلة الباص 35 دقيقة. في أي ساعة يصل؟', ['8:25', '8:05', '8:15', '7:45'], ['8:25', '8:05', '8:15', '7:45'], 0, '7:30 plus 20 minutes is 7:50. Plus 35 minutes is 8:25.', '7:30 زائد 20 دقيقة = 7:50. وزائد 35 دقيقة = 8:25.'),
+    AO('v-rc-3', 'verbal', 3, 'A shop sells pens for 5 pounds each, or 3 pens for 12 pounds. How much do you save by buying 6 pens in the 3-for-12 offer?', 'يبيع محل أقلاماً بخمسة جنيهات للقلم، أو 3 أقلام بـ12 جنيهاً. كم توفر إذا اشتريت 6 أقلام بعرض الثلاثة؟', ['6 pounds', '3 pounds', '12 pounds', 'Nothing'], ['6 جنيهات', '3 جنيهات', '12 جنيهاً', 'لا شيء'], 0, '6 pens at 5 pounds cost 30. Two offers cost 24. You save 6.', '6 أقلام بـ5 جنيهات = 30. عرضان = 24. التوفر 6 جنيهات.'),
+    AO('v-rc-4', 'verbal', 3, 'Nadia reads 15 pages on Saturday and twice that on Sunday. She has 100 pages left after Sunday. How long is the book?', 'تقرأ نادية 15 صفحة السبت وضِعفها الأحد. بقي لها 100 صفحة بعد الأحد. كم صفحة في الكتاب؟', ['145 pages', '130 pages', '160 pages', '115 pages'], ['145 صفحة', '130 صفحة', '160 صفحة', '115 صفحة'], 0, '15 plus 30 is 45. 45 plus 100 is 145 pages.', '15 زائد 30 = 45. و45 زائد 100 = 145 صفحة.'),
+    AO('v-rc-5', 'verbal', 4, 'A train leaves at 09:45 and arrives at 13:10. It stops for 15 minutes at one station. How long is it actually moving?', 'يخرج قطار الساعة 09:45 ويصل 13:10. يتوقف 15 دقيقة في محطة واحدة. كم مدة حركته الفعلية؟', ['3 hours 10 minutes', '3 hours 25 minutes', '2 hours 55 minutes', '3 hours 40 minutes'], ['3 ساعات و10 دقائق', '3 ساعات و25 دقيقة', 'ساعتان و55 دقيقة', '3 ساعات و40 دقيقة'], 0, '09:45 to 13:10 is 3 hours 25 minutes. Minus 15 minutes is 3 hours 10 minutes.', 'من 09:45 إلى 13:10 ثلاث ساعات و25 دقيقة. ناقص 15 دقيقة = 3 ساعات و10 دقائق.'),
+    AO('v-def-1', 'verbal', 1, 'Which word means the opposite of "empty"?', 'أي كلمة عكس "فارغ"؟', ['Full', 'Open', 'Wide', 'Clean'], ['ممتلئ', 'مفتوح', 'واسع', 'نظيف'], 0, 'Empty is the opposite of full.', 'الفارغ عكس الممتلئ.'),
+    AO('v-def-2', 'verbal', 2, 'A "bicycle" is a kind of ?', '"الدراجة" نوع من ؟', ['Vehicle', 'Animal', 'Building', 'Plant'], ['مركبة', 'حيوان', 'مبنى', 'نبات'], 0, 'A bicycle is a vehicle you ride.', 'الدراجة مركبة تُركب.'),
+    AO('v-def-3', 'verbal', 3, 'If someone is "frugal", they ?', 'إذا كان شخص "مقتصداً" فهو ؟', ['Spend carefully', 'Spend wildly', 'Eat a lot', 'Sleep early'], ['ينفق بحرص', 'ينفق ببذخ', 'يأكل كثيراً', 'ينام مبكراً'], 0, 'Frugal means careful with money.', 'المقتصد حريص في إنفاقه.'),
+    AO('v-def-4', 'verbal', 4, 'A "hypothesis" is best described as ?', 'ما أفضل وصف لـ"الفرضية"؟', ['A proposed explanation to be tested', 'A proven law', 'A measured result', 'A final conclusion'], ['تفسير مقترح يحتاج اختباراً', 'قانون مثبت', 'نتيجة مقاسة', 'استنتاج نهائي'], 0, 'A hypothesis is a proposed explanation that still needs testing.', 'الفرضية تفسير مقترح لم يُختبر بعد.')
+  ];
+  VERBAL2.forEach(q => AUTHORED.push(q));
+
+  /* ---------- stable option order for authored and approved custom questions ----------
+     Seeded only by the question id, applied once at load, so build(), byId(), the runner,
+     the review and the PDF all see the same order. Generated questions keep the order their
+     generator produced with finish(), which is already seeded and stable per id. */
+  function hashId(s) { let h = 2166136261 >>> 0; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return h >>> 0; }
+  function stableOrder(q) {
+    if (!q || q._ordered || !Array.isArray(q.options) || q.options.length < 2) return q;
+    const order = shuffle(rng(hashId(String(q.id))), q.options.map((_, i) => i)); // order[newPos] = oldIndex
+    const inv = []; order.forEach((oldI, newI) => { inv[oldI] = newI; });
+    q.options = order.map(i => q.options[i]);
+    q.answer = inv[q.answer];
+    q.optMap = inv;
+    q._ordered = true;
+    return q;
+  }
+  AUTHORED.forEach(stableOrder);
+  // old saved answers were stored against the previous option order; map an old index to the new one
+  function remapAuthored(id, oldIdx) { const q = AUTHORED.find(x => x.id === id) || CUSTOM.find(x => x.id === id); if (!q || !q.optMap || q.optMap[oldIdx] === undefined) return oldIdx; return q.optMap[oldIdx]; }
+
 
   /* ---------- LOGIC GENERATORS (answers computed) ---------- */
   const NAMES = [['Ali', 'علي'], ['Omar', 'عمر'], ['Sami', 'سامي'], ['Nour', 'نور'], ['Lina', 'لينا'], ['Hadi', 'هادي'], ['Sara', 'سارة'], ['Karim', 'كريم'], ['Mona', 'منى']];
@@ -480,17 +544,38 @@ Object.assign(I18N.ar, {
   }
 
 
+
+  /* ---------- verbal analogy generator: curated pairs, computed distractors ---------- */
+  const ANA = {
+    opposite: [['Hot', 'حار', 'Cold', 'بارد'], ['Up', 'فوق', 'Down', 'تحت'], ['Big', 'كبير', 'Small', 'صغير'], ['Fast', 'سريع', 'Slow', 'بطيء'], ['Day', 'نهار', 'Night', 'ليل'], ['Open', 'مفتوح', 'Closed', 'مغلق'], ['Wet', 'مبلل', 'Dry', 'جاف'], ['Early', 'مبكر', 'Late', 'متأخر'], ['Light', 'خفيف', 'Heavy', 'ثقيل'], ['Young', 'صغير السن', 'Old', 'كبير السن']],
+    part: [['Page', 'صفحة', 'Book', 'كتاب'], ['Wheel', 'عجلة', 'Car', 'سيارة'], ['Petal', 'بتلة', 'Flower', 'زهرة'], ['Finger', 'إصبع', 'Hand', 'يد'], ['Leaf', 'ورقة شجر', 'Tree', 'شجرة'], ['Room', 'غرفة', 'House', 'منزل'], ['Chapter', 'فصل', 'Novel', 'رواية'], ['Branch', 'فرع', 'Tree', 'شجرة']],
+    tool: [['Pen', 'قلم', 'Write', 'يكتب'], ['Knife', 'سكين', 'Cut', 'يقطع'], ['Hammer', 'مطرقة', 'Hit', 'يطرق'], ['Spoon', 'ملعقة', 'Eat', 'يأكل'], ['Brush', 'فرشاة', 'Paint', 'يرسم'], ['Needle', 'إبرة', 'Sew', 'يخيط'], ['Broom', 'مكنسة', 'Sweep', 'يكنس'], ['Scissors', 'مقص', 'Cut', 'يقص']],
+    category: [['Rose', 'وردة', 'Flower', 'زهرة'], ['Carrot', 'جزرة', 'Vegetable', 'خضار'], ['Sparrow', 'عصفور', 'Bird', 'طائر'], ['Oak', 'بلوط', 'Tree', 'شجرة'], ['Copper', 'نحاس', 'Metal', 'معدن'], ['Triangle', 'مثلث', 'Shape', 'شكل'], ['Monday', 'الاثنين', 'Day', 'يوم'], ['Dollar', 'دولار', 'Currency', 'عملة']]
+  };
+  const ANA_WHY = { opposite: T('The two words are opposites.', 'الكلمتان متضادتان.'), part: T('The second word is the whole that contains the first.', 'الكلمة الثانية هي الكل الذي يضم الأولى.'), tool: T('The second word is what you do with the first.', 'الكلمة الثانية هي ما تفعله بالأولى.'), category: T('The second word is the group the first one belongs to.', 'الكلمة الثانية هي المجموعة التي تنتمي إليها الأولى.') };
+  function anaQ(diff, seed) {
+    const r = rng(seed); const keys = Object.keys(ANA);
+    const rel = keys[(Math.max(1, diff) - 1 + ri(r, 0, keys.length - 1)) % keys.length];
+    const pairs = ANA[rel]; const i = ri(r, 0, pairs.length - 1); let j = ri(r, 0, pairs.length - 1); let guard = 0;
+    while (j === i && guard++ < 30) j = ri(r, 0, pairs.length - 1);
+    const p1 = pairs[i], p2 = pairs[j];
+    const q = { id: `ana-${diff}-${seed}`, cat: 'verbal', diff, type: 'choice', prompt: T(`${p1[0]} is to ${p1[2]} as ${p2[0]} is to ?`, `${p1[1]} بالنسبة لـ${p1[3]} كـ${p2[1]} بالنسبة إلى ؟`), explain: ANA_WHY[rel] };
+    const used = new Set([p2[2]]); const wrongs = [];
+    shuffle(r, pairs).forEach(p => { if (wrongs.length < 3 && !used.has(p[2])) { used.add(p[2]); wrongs.push({ t: T(p[2], p[3]) }); } });
+    return finish(r, q, { t: T(p2[2], p2[3]) }, wrongs);
+  }
+
   /* ---------- custom (approved AI / imported) questions, lookup by id ---------- */
   let CUSTOM = [];
   function setCustom(list) { CUSTOM = (list || []).filter(q => q && q.status !== 'disabled'); }
-  const GEN_BY = { num: numericSeq, math: mathWord, mat: matrixQ, spa: spatialQ, mem: digitMemory, vmem: cellsMemory, att: attentionQ, ord: orderQ, day: dayQ };
+  const GEN_BY = { ana: anaQ, num: numericSeq, math: mathWord, mat: matrixQ, spa: spatialQ, mem: digitMemory, vmem: cellsMemory, att: attentionQ, ord: orderQ, day: dayQ };
   function byId(id, all) {
     const m = /^([a-z]+)-(\d)-(\d+)$/.exec(id);
     if (m && GEN_BY[m[1]]) return GEN_BY[m[1]](+m[2], +m[3]);
     return AUTHORED.find(q => q.id === id) || (all || CUSTOM).find(q => q.id === id) || null;
   }
   const normTxt = x => String(x || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-  function fingerprint(q) { const o = (q.options || []).map(x => normTxt(x.t && x.t.en !== undefined ? x.t.en : x.t)).sort().join('|'); return normTxt(q.prompt && q.prompt.en) + '#' + normTxt(q.body && q.body.text) + '#' + o; }
+  function fingerprint(q) { const o = (q.options || []).map(x => x.svg !== undefined ? 'S' + normTxt(x.svg) : normTxt(x.t && x.t.en !== undefined ? x.t.en : x.t)).sort().join('|'); const b = q.body ? (q.body.text || q.body.svg || '') : ''; return normTxt(q.prompt && q.prompt.en) + '#' + normTxt(b) + '#' + o; }
   // strict check for questions that come from outside the code (AI output or imported files). Text only, no markup.
   function validateExternal(q, existing) {
     const errs = [];
@@ -511,9 +596,12 @@ Object.assign(I18N.ar, {
     if (!errs.length && existing) { const fp = fingerprint(q), pf = normTxt(q.prompt.en) + '#' + normTxt(q.body && q.body.text); if ([...existing, ...AUTHORED].some(e => fingerprint(e) === fp || (pf.length > 40 && normTxt(e.prompt && e.prompt.en) + '#' + normTxt(e.body && e.body.text) === pf))) errs.push('duplicate of an existing question'); }
     return errs;
   }
+  const GEN_ID_RE = /^([a-z]+)-(\d)-(\d+)$/;
+  const isGenId = id => { const m = GEN_ID_RE.exec(String(id || '')); return !!(m && GEN_BY[m[1]]); };
+  const safeId = id => (id && /^[\w-]{3,40}$/.test(id) && !isGenId(id)) ? id : 'c-' + Math.random().toString(36).slice(2, 9);
   function clean(q, source) { // keep only known fields
     const t2 = v => ({ en: String(v.en).trim(), ar: String(v.ar).trim() });
-    const o = { id: q.id && /^[\w-]{3,40}$/.test(q.id) ? q.id : 'c-' + Math.random().toString(36).slice(2, 9), cat: q.cat, diff: q.diff, type: 'choice', prompt: t2(q.prompt), explain: t2(q.explain), options: q.options.map(x => ({ t: t2(x.t) })), answer: q.answer, authored: true, source: source || 'import', status: 'pending', createdAt: Date.now() };
+    const o = { id: safeId(q.id), cat: q.cat, diff: q.diff, type: 'choice', prompt: t2(q.prompt), explain: t2(q.explain), options: q.options.map(x => ({ t: t2(x.t) })), answer: q.answer, authored: true, source: source || 'import', status: 'pending', createdAt: Date.now() };
     if (q.body) o.body = { text: String(q.body.text).trim() };
     return o;
   }
@@ -521,24 +609,34 @@ Object.assign(I18N.ar, {
   /* ---------- tests ---------- */
   const CATS = ['logical', 'numerical', 'visual', 'verbal', 'spatial', 'memory', 'advanced'];
   const GENS = {
-    logical: [['ord', orderQ], ['day', dayQ]], numerical: [['num', numericSeq], ['math', mathWord]], visual: [['mat', matrixQ]], verbal: [], spatial: [['spa', spatialQ]],
+    logical: [['ord', orderQ], ['day', dayQ]], numerical: [['num', numericSeq], ['math', mathWord]], visual: [['mat', matrixQ]], verbal: [['ana', anaQ]], spatial: [['spa', spatialQ]],
     memory: [['mem', digitMemory], ['vmem', cellsMemory], ['att', attentionQ]]
   };
   function pool(cat, diff, seed, size) {
     const out = [], r = rng(seed * 31 + diff);
     const gs = GENS[cat] || [];
     AUTHORED.concat(CUSTOM).filter(q => q.cat === cat && Math.abs(q.diff - diff) <= (cat === 'advanced' ? 4 : 1)).forEach(q => out.push(q));
-    const needGen = Math.max(0, size - out.length);
+    const needGen = Math.max(gs.length ? 2 : 0, size - out.length);
     for (let i = 0; i < needGen && gs.length; i++) { const g = gs[i % gs.length]; out.push(g[1](diff, seed * 1000 + i * 17 + 1)); }
     return out;
   }
   function build(testDef, seed) {
-    const r = rng(seed); let qs = [];
-    if (testDef.mix) { testDef.mix.forEach(([cat, diff, n], idx) => { const p = pool(cat, diff, seed + idx * 101, n + 6); qs = qs.concat(shuffle(r, p).slice(0, n)); }); }
-    else { qs = shuffle(r, pool(testDef.cat, testDef.diff, seed, testDef.n + 8)).slice(0, testDef.n); }
-    // dedupe by id and by prompt+body
-    const seen = new Set(); qs = qs.filter(q => { const k = q.id; if (seen.has(k)) return false; seen.add(k); return true; });
-    return qs;
+    const r = rng(seed); const picked = [];
+    const ids = new Set(), fps = new Set(), bodies = new Set();
+    const take = q => {
+      if (!q || ids.has(q.id)) return false;                       // same question twice
+      const fp = fingerprint(q);
+      if (fps.has(fp)) return false;                               // same content under a different id
+      const bt = q.body && q.body.text ? normTxt(q.prompt && q.prompt.en) + '#' + normTxt(q.body.text) : '';
+      if (bt && bodies.has(bt)) return false;                      // same sequence or text, different options
+      ids.add(q.id); fps.add(fp); if (bt) bodies.add(bt); picked.push(q); return true;
+    };
+    if (testDef.mix) testDef.mix.forEach(([cat, diff, n], idx) => {
+      const p = shuffle(r, pool(cat, diff, seed + idx * 101, n + 12));
+      let got = 0; for (let i = 0; i < p.length && got < n; i++) if (take(p[i])) got++;
+    });
+    else { const p = shuffle(r, pool(testDef.cat, testDef.diff, seed, testDef.n + 14)); for (let i = 0; i < p.length && picked.length < testDef.n; i++) take(p[i]); }
+    return picked;
   }
   const TESTS = [
     { id: 'daily', hidden: true, cat: 'mixed', diff: 2, minutes: 8, n: 5, mix: [['logical', 2, 1], ['numerical', 2, 1], ['visual', 2, 1], ['verbal', 2, 1], ['memory', 2, 1]], title: T('Daily Challenge', 'تحدي اليوم'), desc: T('Five mixed questions, new every day.', 'خمسة أسئلة متنوعة، جديدة كل يوم.') },
@@ -573,7 +671,7 @@ Object.assign(I18N.ar, {
     if (!CATS.includes(q.cat)) errs.push('bad category');
     return errs;
   }
-  const api = { setCustom, byId, fingerprint, validateExternal, clean, rng, shuffle, build, validate, TESTS, CATS, AUTHORED, pool, GENS, generators: { orderQ, dayQ, numericSeq, mathWord, matrixQ, spatialQ, digitMemory, cellsMemory, attentionQ } };
+  const api = { setCustom, byId, fingerprint, validateExternal, clean, rng, shuffle, build, validate, TESTS, CATS, AUTHORED, pool, GENS, hashId, stableOrder, remapAuthored, isGenId, BANKV: 2, generators: { orderQ, dayQ, numericSeq, mathWord, matrixQ, spatialQ, digitMemory, cellsMemory, attentionQ, anaQ } };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.IQBank = api;
 })(typeof window !== 'undefined' ? window : globalThis);
 </script>
@@ -651,10 +749,12 @@ Object.assign(I18N.ar, {
   const B = root.IQBank;
   const typeOf = id => { const m = /^([a-z]+)-\d-\d+$/.exec(id); if (m && ['num', 'math', 'mat', 'spa', 'mem', 'vmem', 'att', 'ord', 'day'].includes(m[1])) return m[1]; return id.startsWith('c-') ? 'ai' : 'auth'; };
 
+  const LABEL_MIN = 4; // a category needs this many questions before it gets a strong/weak verdict
   function analyze(a, qs, hist, ctx) {
-    const { t } = ctx; const out = { cats: [], strong: [], weak: [], byDiff: [], patterns: [], recs: [], progress: null };
-    Object.entries(a.cat).forEach(([c, v]) => { const p = v.wm ? Math.round(v.w / v.wm * 100) : 0; out.cats.push({ c, p, n: v.n, ok: v.c }); });
-    const usable = out.cats.filter(x => x.n >= 2).sort((x, y) => y.p - x.p);
+    const { t } = ctx; const out = { cats: [], strong: [], weak: [], indicative: [], byDiff: [], patterns: [], recs: [], progress: null };
+    Object.entries(a.cat).forEach(([c, v]) => { const p = v.wm ? Math.round(v.w / v.wm * 100) : 0; out.cats.push({ c, p, n: v.n, ok: v.c, small: v.n < LABEL_MIN }); });
+    out.indicative = out.cats.filter(x => x.small).map(x => x.c);
+    const usable = out.cats.filter(x => !x.small).sort((x, y) => y.p - x.p);
     if (usable.length >= 2) { out.strong = usable.filter(x => x.p >= 65).slice(0, 2); out.weak = usable.filter(x => x.p < 65 && !out.strong.includes(x)).slice(-2).reverse(); if (!out.weak.length && usable[usable.length - 1].p < 85 && usable[usable.length - 1] !== usable[0]) out.weak = [usable[usable.length - 1]]; }
     else if (usable.length === 1) { (usable[0].p >= 65 ? out.strong : out.weak).push(usable[0]); }
     for (let d = 1; d <= 4; d++) { const g = qs.filter(q => q.diff === d); if (g.length) out.byDiff.push({ d, n: g.length, ok: g.filter(q => a.answers[q.id] === q.answer).length }); }
@@ -663,6 +763,7 @@ Object.assign(I18N.ar, {
     const qt = a.qt || {};
     const fast = wrong.filter(q => qt[q.id] !== undefined && qt[q.id] < 5000).length; if (fast >= 2) out.patterns.push(t('pat_rushed').replace('{n}', fast));
     if (a.skip >= 2) out.patterns.push(t('pat_skip').replace('{n}', a.skip));
+    if (a.skip === 1) out.patterns.push(t('pat_skip1'));
     const mirror = wrong.filter(q => typeOf(q.id) === 'spa').length; if (mirror >= 1) out.patterns.push(t('pat_mirror').replace('{n}', mirror));
     const miss = {}; qs.forEach(q => { if (a.answers[q.id] !== q.answer) { const k = typeOf(q.id); miss[k] = miss[k] || { m: 0, n: 0 }; miss[k].m++; } }); qs.forEach(q => { const k = typeOf(q.id); if (miss[k]) miss[k].n++; });
     const worst = Object.entries(miss).filter(([, v]) => v.m >= 2).sort((x, y) => y[1].m - x[1].m).slice(0, 2).map(([k]) => t('type_' + k)); if (worst.length) out.patterns.push(t('pat_type').replace('{x}', worst.join(', ')));
@@ -717,7 +818,7 @@ Object.assign(I18N.ar, {
     const circ = 2 * Math.PI * 52, off = circ * (1 - a.weighted / 100);
     const ring = `<svg viewBox="0 0 130 130" style="width:130px;height:130px"><circle cx="65" cy="65" r="52" fill="none" stroke="#e7e9f6" stroke-width="12"/><circle cx="65" cy="65" r="52" fill="none" stroke="#6a6cf3" stroke-width="12" stroke-linecap="round" stroke-dasharray="${circ}" stroke-dashoffset="${off}" transform="rotate(-90 65 65)"/><text x="65" y="72" text-anchor="middle" font-size="26" font-weight="800" fill="#121733">${a.weighted}%</text></svg>`;
     const kp = (v, l, c) => `<div style="flex:1;border:1px solid #dfe3f3;border-radius:12px;padding:10px;text-align:center"><div style="font-size:20px;font-weight:800;color:${c || '#121733'}">${v}</div><div style="color:#5b6385;font-size:11px">${esc(l)}</div></div>`;
-    const catRows = an.cats.map(c => `<div style="display:flex;align-items:center;gap:10px;margin:6px 0"><div style="width:150px;font-size:12px">${esc(t('cat_' + c.c))}<div style="color:#5b6385;font-size:10px">${c.ok}/${c.n}</div></div><div style="flex:1;height:10px;background:#e7e9f6;border-radius:6px;overflow:hidden"><div style="width:${c.p}%;height:100%;background:linear-gradient(90deg,#4d9bff,#a78bfa)"></div></div><b style="width:38px;text-align:end">${c.p}%</b></div>`).join('');
+    const catRows = an.cats.map(c => `<div style="display:flex;align-items:center;gap:10px;margin:6px 0"><div style="width:150px;font-size:12px">${esc(t('cat_' + c.c))}<div style="color:#5b6385;font-size:10px">${c.ok}/${c.n} ${esc(t('questions'))}${c.small ? ' · ' + esc(t('indicative')) : ''}</div></div><div style="flex:1;height:10px;background:#e7e9f6;border-radius:6px;overflow:hidden"><div style="width:${c.p}%;height:100%;background:linear-gradient(90deg,#4d9bff,#a78bfa)"></div></div><b style="width:76px;text-align:end">${c.p}%<span style="color:#5b6385;font-size:10px;font-weight:400"> (n=${c.n})</span></b></div>`).join('');
     const ul = arr => `<ul style="margin:4px 0 0;padding-inline-start:18px">${arr.map(x => `<li>${x}</li>`).join('')}</ul>`;
     const sec = (h, body) => `<div style="margin-top:10px"><div style="font-weight:800;font-size:14px;margin-bottom:3px">${esc(h)}</div>${body}</div>`;
     const chart = an.cats.length >= 3 ? radar(an.cats, ctx, PDFPAL) : diffBars(an.byDiff, ctx, PDFPAL);
@@ -728,7 +829,7 @@ Object.assign(I18N.ar, {
     const p1 = `<div style="${wrapStyle(lang)}">${head(1)}<div style="font-size:24px;font-weight:800">${esc(t('res_title'))}</div><div style="display:flex;gap:18px;align-items:center;margin:12px 0"><div style="text-align:center">${ring}<div style="font-size:10px;color:#5b6385">${esc(t('weighted'))}</div></div><div style="flex:1;display:flex;flex-wrap:wrap;gap:8px">${kp(a.correct, t('correct'), '#12a36b')}${kp(a.wrong, t('incorrect'), '#e0445a')}${kp(a.skip, t('skipped'))}${kp(a.accuracy + '%', t('accuracy'))}<div style="flex-basis:100%;display:flex;gap:8px">${kp(Math.floor(a.ms / 60000) + ':' + String(Math.round(a.ms / 1000) % 60).padStart(2, '0'), t('time_taken'))}${kp(an.avgTime === null ? '-' : an.avgTime + 's', t('avg_time'))}</div></div></div>
     <div style="border-inline-start:4px solid #e69a1e;background:#fff7e8;padding:8px 12px;border-radius:8px;font-size:12px"><b>${esc(t('res_note_title'))}.</b> ${esc(t('res_note'))}</div>
     <div style="display:flex;gap:18px;margin-top:12px;align-items:center"><div style="flex:1">${sec(t('by_cat'), catRows)}</div><div style="width:230px">${chart}</div></div>
-    ${an.strong.length ? sec(t('strengths'), ul(an.strong.map(x => esc(t('cat_' + x.c)) + ' (' + x.p + '%)'))) : ''}${an.weak.length ? sec(t('weak'), ul(an.weak.map(x => esc(t('cat_' + x.c)) + ' (' + x.p + '%)'))) : ''}
+    ${an.strong.length ? sec(t('strengths'), ul(an.strong.map(x => esc(t('cat_' + x.c)) + ' (' + x.p + '%, n=' + x.n + ')'))) : ''}${an.weak.length ? sec(t('weak'), ul(an.weak.map(x => esc(t('cat_' + x.c)) + ' (' + x.p + '%, n=' + x.n + ')'))) : ''}${an.indicative.length ? sec(t('indicative'), ul(an.indicative.map(c => esc(t('cat_' + c)) + ' (' + esc(t('indicative_note')) + ')'))) : ''}
     ${sec(t('patterns'), ul(an.patterns.map(esc)))}${sec(t('progress'), `<div>${esc(prog)}</div>${tr.length > 1 ? `<div style="width:230px">${trend(tr, ctx, PDFPAL)}</div>` : ''}`)}${an.recs.length ? sec(t('recs'), ul(an.recs.map(r => esc(L(r.test.title)) + ': ' + esc(r.why)))) : ''}${foot}</div>`;
     const pages = [p1]; const per = 3; const ot = o => o.svg !== undefined ? `<span style="display:inline-block;width:46px;height:46px;vertical-align:middle;color:#121733">${o.svg}</span>` : esc(L(o.t));
     for (let i = 0; i < qs.length; i += per) {
@@ -925,6 +1026,10 @@ const LS = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSO
 let lang = LS.get('iq_lang', (navigator.language || '').startsWith('ar') ? 'ar' : 'en'), theme = LS.get('iq_theme', 'dark');
 const t = k => (I18N[lang][k] !== undefined ? I18N[lang][k] : k);
 const L = o => (o && typeof o === 'object' && o.en !== undefined) ? o[lang] : o;
+// plurals: English one/many, Arabic one/two/few/many
+const arPlural = (n, k) => n === 1 ? t(k + '_one') : n === 2 ? t(k + '_two') : (n % 100 >= 3 && n % 100 <= 10) ? t(k + '_few') : t(k + '_many');
+const qWord = n => lang === 'ar' ? arPlural(n, 'q') : (n === 1 ? t('q_one') : t('q_many'));
+const dayWord = n => lang === 'ar' ? arPlural(n, 'day') : (n === 1 ? t('day_one') : t('day_many'));
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const P = { brain: '<path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V4a3 3 0 0 0-3 0z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/>', logical: '<path d="M10 3H6a2 2 0 0 0-2 2v4a2 2 0 0 0 2 0 2 2 0 0 1 0 4 2 2 0 0 0-2 0v4a2 2 0 0 0 2 2h4a2 2 0 0 0 0-2 2 2 0 0 1 4 0 2 2 0 0 0 0 2h4a2 2 0 0 0 2-2v-4"/>', numerical: '<path d="M5 9h14M5 15h14M10 3 8 21M16 3l-2 18"/>', visual: '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', verbal: '<path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2z"/><path d="M8 7h6M8 11h6"/>', spatial: '<path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/>', memory: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>', advanced: '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>', mixed: '<path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/>', clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', check: '<path d="m5 12 5 5 9-10"/>', x: '<path d="M6 6l12 12M18 6 6 18"/>', moon: '<path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/>', sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>', globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>', arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>', back: '<path d="M19 12H5M11 6l-6 6 6 6"/>', menu: '<path d="M4 7h16M4 12h16M4 17h16"/>', shield: '<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>', bolt: '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>', hist: '<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/>', flag: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>', lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>', up: '<path d="M12 19V5M6 11l6-6 6 6"/>', heart: '<path d="M12 20s-7-4.4-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.6-9 9-9 9z"/>', gear: '<path d="M4 6h9M19 6h1M4 12h3M13 12h7M4 18h11M21 18h-1"/><circle cx="16" cy="6" r="2.2"/><circle cx="10" cy="12" r="2.2"/><circle cx="18" cy="18" r="2.2"/>', file: '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>', share: '<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/>', down: '<path d="M12 5v14M6 13l6 6 6-6"/>', spark: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>' };
 const ic = n => `<svg class="i${n === 'arrow' || n === 'back' ? ' flip' : ''}" viewBox="0 0 24 24" aria-hidden="true">${P[n] || ''}</svg>`;
@@ -934,6 +1039,27 @@ const cats = B.CATS;
 const allCustom = () => LS.get('iq_custom', []);
 function loadCustom() { B.setCustom(allCustom().filter(q => q.status === 'approved')); }
 loadCustom();
+
+/* saved answers were stored against the option order of the version that recorded them.
+   Authored and custom questions can be mapped exactly (B.remapAuthored). Generated questions
+   whose generator changed in this version cannot, so those attempts are marked for review only. */
+const BANKV = 2;
+function migrateAttempt(att) {
+  if (!att || att.bankv === BANKV) return att;
+  const ans = {};
+  Object.keys(att.answers || {}).forEach(id => { ans[id] = B.remapAuthored(id, att.answers[id]); });
+  att.answers = ans; att.bankv = BANKV;
+  att.legacyReview = (att.qids || []).some(id => /^mat-4-/.test(id) || /^spa-[34]-/.test(id));
+  return att;
+}
+function migrateStore() {
+  const h = LS.get('iq_history', []); let ch = false;
+  h.forEach(a => { if (a.bankv !== BANKV) { migrateAttempt(a); ch = true; } });
+  if (ch) LS.set('iq_history', h);
+  const pr = LS.get('iq_progress', null);
+  if (pr && pr.bankv !== BANKV) { migrateAttempt(pr); LS.set('iq_progress', pr); }
+}
+migrateStore();
 const Adm = window.IQAdminFactory({ t, L, esc, ic, shell: (...a) => shell(...a), toast, diffChip: x => diffChip(x), allCustom, loadCustom, cats, B, LS, render: () => render() });
 let run = null, timerH = null, memH = null, toastH = null;
 
@@ -981,7 +1107,7 @@ const diffChip = d => `<span class="chip d${d}">${t('d' + d)}</span>`;
 function testCard(x) {
   const f = favs().includes(x.id);
   return `<div class="tw"><button class="fav ${f ? 'on' : ''}" data-fav="${x.id}" aria-pressed="${f}" aria-label="${f ? t('fav_del') : t('fav_add')}" title="${f ? t('fav_del') : t('fav_add')}">${ic('heart')}</button><a class="card" href="#/test/${x.id}">${cico(x.cat)}<h3>${esc(L(x.title))}</h3><p>${esc(L(x.desc))}</p>
-  <div class="chips">${diffChip(x.diff)}<span class="chip">${ic('clock')}${x.minutes} ${t('minutes')}</span><span class="chip">${x.n} ${t('questions')}</span></div></a></div>`;
+  <div class="chips">${diffChip(x.diff)}<span class="chip">${ic('clock')}${x.minutes} ${t('minutes')}</span><span class="chip">${x.n} ${qWord(x.n)}</span></div></a></div>`;
 }
 function resumeBanner() {
   const pr = LS.get('iq_progress', null); if (!pr) return '';
@@ -1026,7 +1152,7 @@ function pageIntro(id) {
   const td = B.TESTS.find(x => x.id === id); if (!td) return page404();
   let timed = true; const hasMem = td.cat === 'memory' || td.cat === 'mixed' && false;
   const draw = () => shell('tests', `<div class="wrap"><div class="intro"><button class="crumb" id="bk">${ic('back')} ${t('back')}</button>${cico(td.cat)}<h1>${esc(L(td.title))}</h1><p style="color:var(--muted)">${esc(L(td.desc))} · ${t('cat_' + td.cat)}</p>
-  <div class="facts"><div class="fact"><b>${td.n}</b><span>${t('questions')}</span></div><div class="fact"><b>${timed ? td.minutes : '∞'}</b><span>${timed ? t('minutes') : t('no_limit')}</span></div><div class="fact"><b>${t('d' + td.diff)}</b><span>${t('diff')}</span></div><div class="fact"><b>${timed ? t('timed') : t('untimed')}</b><span>${t('mode')}</span></div></div>
+  <div class="facts"><div class="fact"><b>${td.n}</b><span>${qWord(td.n)}</span></div><div class="fact"><b>${timed ? td.minutes : '∞'}</b><span>${timed ? t('minutes') : t('no_limit')}</span></div><div class="fact"><b>${t('d' + td.diff)}</b><span>${t('diff')}</span></div><div class="fact"><b>${timed ? t('timed') : t('untimed')}</b><span>${t('mode')}</span></div></div>
   <div class="card"><h3>${t('intro_instr')}</h3><ul class="ins"><li>${t('instr1')}</li><li>${t('instr2')}</li><li>${t('instr3')}</li>${td.cat === 'memory' ? `<li>${t('instr_mem')}</li>` : ''}</ul></div>
   <div style="margin:18px 0"><div class="seg" role="group" aria-label="${t('mode')}"><button data-m="1" class="${timed ? 'on' : ''}">${t('timed')}</button><button data-m="0" class="${timed ? '' : 'on'}">${t('untimed')}</button></div></div>
   <button class="btn big" id="go">${t('start_test')} ${ic('arrow')}</button></div></div>`);
@@ -1086,7 +1212,7 @@ function drawQ(anim) {
   const answered = Object.keys(run.answers).length;
   const grid = q.optionLayout === 'grid';
   $app.innerHTML = `<div class="runbar"><div class="wrap in"><button class="ib" id="exit" aria-label="${t('exit_test')}" title="${t('exit_test')}">${ic('x')}</button><div style="flex:1"><div style="font-size:.85rem;color:var(--muted);font-weight:650">${esc(L(run.td.title))} · ${answered}/${n} ${t('answered')}</div><div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${run.idx + 1}"><i style="width:${(run.idx + 1) / n * 100}%"></i></div></div>${run.timed ? `<span class="timer">${ic('clock')}<span id="tm">${fmtTime(limitMs() - elapsedNow())}</span></span>` : ''}</div></div>
-  <main id="main" class="wrap"><div class="qwrap"><div class="card qcard"><div class="qnum">${t('question')} ${run.idx + 1} ${t('of')} ${n} · ${t('cat_' + q.cat)}</div><h2 class="qtext">${esc(L(q.prompt))}</h2>${bodyHtml(q, showMem)}<div class="opts ${grid ? 'grid' : ''}" role="radiogroup" id="opts">${q.options.map((o, i) => optHtml(o, i, ans === i, showMem)).join('')}</div>
+  <main id="main" class="wrap"><div class="qwrap"><div class="card qcard"><div class="qnum">${t('question')} ${run.idx + 1} ${t('of')} ${n} · ${t('cat_' + q.cat)}${q.sub ? ' · ' + t('sub_' + q.sub) : ''}</div><h2 class="qtext">${esc(L(q.prompt))}</h2>${bodyHtml(q, showMem)}<div class="opts ${grid ? 'grid' : ''}" role="radiogroup" id="opts">${q.options.map((o, i) => optHtml(o, i, ans === i, showMem)).join('')}</div>
   <div class="navrow"><button class="btn ghost" id="prev" ${run.idx === 0 ? 'disabled' : ''}>${ic('back')} ${t('prev')}</button><button class="btn ghost" id="flag">${ic('flag')} <span class="fl">${t('flag')}${run.flags[q.id] ? ' ✓' : ''}</span></button>${run.idx < n - 1 ? `<button class="btn" id="next">${t('next')} ${ic('arrow')}</button>` : `<button class="btn" id="rev">${t('review')} ${ic('check')}</button>`}</div></div>
   <div class="dots" aria-label="${t('review')}">${run.qs.map((x, i) => `<button class="dot ${run.answers[x.id] !== undefined ? 'a' : ''} ${i === run.idx ? 'cur' : ''} ${run.flags[x.id] ? 'f' : ''}" data-j="${i}" aria-label="${t('question')} ${i + 1}">${i + 1}</button>`).join('')}</div></div></main>`;
   if (anim === false) {} 
@@ -1109,13 +1235,13 @@ function modal(title, text, btns) {
 }
 function confirmSubmit() {
   const un = run.qs.filter(q => run.answers[q.id] === undefined).length;
-  modal(t('confirm_submit'), un ? t('confirm_unans').replace('{n}', un) : t('answered') + ' ✓', [[t('keep_going'), 'ghost', () => { if (un) { run.idx = run.qs.findIndex(q => run.answers[q.id] === undefined); save(); drawQ(); } }], [t('yes_submit'), '', () => finish(false)]]);
+  modal(t('confirm_submit'), un ? t('confirm_unans').replace('{n}', un).replace('{q}', qWord(un)) : t('answered') + ' ✓', [[t('keep_going'), 'ghost', () => { if (un) { run.idx = run.qs.findIndex(q => run.answers[q.id] === undefined); save(); drawQ(); } }], [t('yes_submit'), '', () => finish(false)]]);
 }
 function finish(auto) {
   stopTimers(); tick(); run.lastQ = null; const ms = Math.min(elapsedNow(), run.timed ? limitMs() : Infinity);
   let correct = 0, wrong = 0, skip = 0, wsum = 0, wmax = 0; const cat = {};
   run.qs.forEach(q => { const a = run.answers[q.id]; const c = cat[q.cat] = cat[q.cat] || { c: 0, n: 0, w: 0, wm: 0 }; c.n++; c.wm += q.diff; wmax += q.diff; if (a === undefined) skip++; else if (a === q.answer) { correct++; c.c++; c.w += q.diff; wsum += q.diff; } else wrong++; });
-  const att = { id: 'a' + Date.now().toString(36), at: Date.now(), testId: run.td.id, seed: run.seed, qids: run.qs.map(q => q.id), answers: run.answers, ms, correct, wrong, skip, n: run.qs.length, accuracy: Math.round(correct / run.qs.length * 100), weighted: Math.round(wmax ? wsum / wmax * 100 : 0), cat, qt: run.qt, timed: run.timed };
+  const att = { id: 'a' + Date.now().toString(36), at: Date.now(), bankv: BANKV, testId: run.td.id, seed: run.seed, qids: run.qs.map(q => q.id), answers: run.answers, ms, correct, wrong, skip, n: run.qs.length, accuracy: Math.round(correct / run.qs.length * 100), weighted: Math.round(wmax ? wsum / wmax * 100 : 0), cat, qt: run.qt, timed: run.timed };
   const h = LS.get('iq_history', []); h.push(att); LS.set('iq_history', h.slice(-200)); localStorage.removeItem('iq_progress'); run = null;
   if (auto) toast(t('time_up')); go('/results/' + att.id);
 }
@@ -1136,7 +1262,8 @@ function pageResults(id) {
   ${an.recs.length ? `<h4 style="margin-top:12px">${t('recs')}</h4><div class="grid g3">${an.recs.map(r => `<a class="card" href="#/test/${r.test.id}" style="box-shadow:none"><b>${esc(L(r.test.title))}</b><p>${esc(r.why)}</p></a>`).join('')}</div>` : ''}</div>
   <div class="card" style="margin-top:16px"><h3>${ic('spark')} ${t('ai_fb')}</h3><div id="aiFb"><p style="color:var(--muted)">${window.IQAI.configured() ? '' : t('ai_fb_off')}</p>${window.IQAI.configured() ? `<button class="btn ghost" id="aiFbBtn">${t('ai_fb_btn')}</button>` : ''}</div></div>`;
   const lvl = p => p >= 85 ? 'level_strong' : p >= 65 ? 'level_good' : p >= 40 ? 'level_dev' : 'level_practice';
-  const rows = Object.entries(a.cat).map(([c, v]) => { const p = Math.round(v.wm ? v.w / v.wm * 100 : 0); return `<div class="row"><span>${t('cat_' + c)}<br><small style="color:var(--muted)">${v.c}/${v.n} · ${t(lvl(p))}</small></span><div class="bar2"><i style="width:${p}%"></i></div><b>${p}%</b></div>`; }).join('');
+  const rows = Object.entries(a.cat).map(([c, v]) => { const p = Math.round(v.wm ? v.w / v.wm * 100 : 0); const small = v.n < 4; return `<div class="row"><span>${t('cat_' + c)}<br><small style="color:var(--muted)">${v.c}/${v.n} · ${small ? t('indicative') : t(lvl(p))}</small></span><div class="bar2"><i style="width:${p}%"></i></div><b>${p}% <small style="color:var(--muted);font-weight:400">(n=${v.n})</small></b></div>`; }).join('');
+  const smallNote = Object.values(a.cat).some(v => v.n < 4) ? `<p class="sample">${t('indicative_note')}</p>` : '';
   let only = false;
   const rev = () => qs.map((q, i) => { const u = a.answers[q.id], ok = u === q.answer; if (only && ok) return ''; const ot = o => o.svg !== undefined ? o.svg : esc(L(o.t));
     return `<div class="rev ${u === undefined ? '' : ok ? 'ok' : 'no'}"><div style="display:flex;justify-content:space-between;gap:10px"><b>${i + 1}. ${esc(L(q.prompt))}</b><span class="tag ${u === undefined ? 'sk' : ok ? 'ok' : 'no'}">${u === undefined ? t('skipped') : ok ? t('correct') : t('incorrect')}</span></div>${q.body && q.body.svg ? `<div class="qb">${q.body.svg}</div>` : q.body ? `<div style="direction:ltr;font-weight:700">${esc(q.body.text)}</div>` : ''}${q.memory ? `<div style="direction:ltr;font-weight:700">${q.memory.svg ? '' : esc(q.memory.show)}</div>${q.memory.svg ? `<div class="qb">${q.memory.svg}</div>` : ''}` : ''}
@@ -1145,9 +1272,9 @@ function pageResults(id) {
   <div class="card sumgrid"><div class="ring"><svg viewBox="0 0 200 200"><defs><linearGradient id="rg"><stop offset="0" stop-color="#4d9bff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><circle cx="100" cy="100" r="88" fill="none" stroke="var(--line)" stroke-width="14"/><circle cx="100" cy="100" r="88" fill="none" stroke="url(#rg)" stroke-width="14" stroke-linecap="round" stroke-dasharray="${circ}" stroke-dashoffset="${off}"/></svg><div class="c"><b>${a.weighted}%</b><span>${t('weighted')}</span></div></div>
   <div class="kp"><div class="fact"><b class="ok">${a.correct}</b><span>${t('correct')}</span></div><div class="fact"><b class="bad">${a.wrong}</b><span>${t('incorrect')}</span></div><div class="fact"><b>${a.skip}</b><span>${t('skipped')}</span></div><div class="fact"><b>${a.accuracy}%</b><span>${t('accuracy')}</span></div><div class="fact" style="grid-column:1/-1"><b>${fmtTime(a.ms)}</b><span>${t('time_taken')}</span></div></div></div>
   <div class="note" style="margin:16px 0"><b>${t('res_note_title')}</b><br>${t('res_note')}</div>
-  <div class="card bars"><h3>${t('by_cat')}</h3>${rows}</div>${analysisHtml}
+  <div class="card bars"><h3>${t('by_cat')}</h3>${rows}${smallNote}</div>${analysisHtml}
   <div class="cta" style="margin:18px 0"><button class="btn" id="btnPdf">${ic('file')} ${t('pdf')}</button><button class="btn" id="btnShare">${ic('share')} ${t('share')}</button><a class="btn ghost" href="#/test/${td.id}">${t('retake')}</a><a class="btn ghost" href="#/tests">${t('explore')}</a><a class="btn ghost" href="#/history">${t('nav_history')}</a></div>
-  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px"><h2 class="h2" style="margin:0">${t('all_review')}</h2><div class="seg"><button data-o="0" class="on">${t('all_review')}</button><button data-o="1">${t('only_wrong')}</button></div></div><div id="rv">${rev()}</div></div>`);
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px"><h2 class="h2" style="margin:0">${t('all_review')}</h2><div class="seg"><button data-o="0" class="on">${t('all_review')}</button><button data-o="1">${t('only_wrong')}</button></div></div>${a.legacyReview ? `<p class="sample">${t('legacy_review')}</p>` : ''}<div id="rv">${rev()}</div></div>`);
   let pdfBlob = null;
   const getPdf = async () => { if (!pdfBlob) pdfBlob = await IQReport.makePDF(a, qs, an, td, ctx, hist); return pdfBlob; };
   document.getElementById('btnPdf').onclick = async () => { toast(t('pdf_wait')); try { const bl = await getPdf(); const url = URL.createObjectURL(bl); const el = document.createElement('a'); el.href = url; el.download = 'iq-master-report.pdf'; document.body.appendChild(el); el.click(); el.remove(); setTimeout(() => URL.revokeObjectURL(url), 4000); window.__lastPdf = bl; toast(t('pdf_done')); } catch (e) { console.warn(e); toast(t('pdf_fail')); } };
@@ -1235,7 +1362,7 @@ function pageProfile() {
   const initial = (pr.name || t('guest')).trim().charAt(0).toUpperCase();
   shell('profile', `<div class="wrap" style="max-width:960px"><div class="pagehead"><h1>${t('profile_title')}</h1></div>
   <div class="card" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap"><div class="avatar" id="av" style="background:${pr.color}">${esc(initial)}</div><div class="form" style="flex:1;min-width:240px"><label>${t('name')}<input id="pName" maxlength="30" value="${esc(pr.name)}" placeholder="${t('name_ph')}"></label><div><div style="font-weight:650;font-size:.9rem;margin-bottom:6px">${t('color')}</div><div class="sw" role="radiogroup">${COLORS.map(c => `<button class="swb ${c === pr.color ? 'on' : ''}" data-c="${c}" style="background:${c}" aria-label="${c}" role="radio" aria-checked="${c === pr.color}"></button>`).join('')}</div></div></div><button class="btn" id="pSave">${t('save_profile')}</button></div>
-  <div class="kp" style="margin:16px 0"><div class="fact"><b>${st.n}</b><span>${t('tests_taken')}</span></div><div class="fact"><b>${st.best}%</b><span>${t('best_score')}</span></div><div class="fact"><b>${st.cur} ${t('days')}</b><span>${t('cur_streak')}</span></div><div class="fact"><b>${st.bestStreak} ${t('days')}</b><span>${t('best_streak')}</span></div></div>
+  <div class="kp" style="margin:16px 0"><div class="fact"><b>${st.n}</b><span>${t('tests_taken')}</span></div><div class="fact"><b>${st.best}%</b><span>${t('best_score')}</span></div><div class="fact"><b>${st.cur} ${dayWord(st.cur)}</b><span>${t('cur_streak')}</span></div><div class="fact"><b>${st.bestStreak} ${dayWord(st.bestStreak)}</b><span>${t('best_streak')}</span></div></div>
   ${dailyCard()}
   <h2 class="h2" style="margin-top:26px">${t('ach_title')}</h2><p style="color:var(--muted);margin-top:-12px">${t('ach_note')}</p><div class="grid g4">${ach.map(([k, got]) => `<div class="card ach ${got ? 'got' : ''}" data-ach="${k}" style="box-shadow:none;${got ? '' : 'opacity:.6'}"><div class="cico" style="--c1:${got ? '#10b981' : '#64748b'};--c2:${got ? '#06b6d4' : '#475569'}">${ic(ACI[k])}</div><h3>${t('ach_' + k)}</h3><p>${t('ach_' + k + '_d')}</p><div class="chips"><span class="chip ${got ? 'd1' : ''}">${got ? t('earned') : t('locked')}</span></div></div>`).join('')}</div>
   <h2 class="h2" style="margin-top:26px">${t('fav_title')}</h2>${fl.length ? `<div class="grid g3">${fl.map(testCard).join('')}</div>` : `<p class="empty" style="padding:20px">${t('no_fav')}</p>`}
