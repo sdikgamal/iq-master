@@ -1270,6 +1270,35 @@ window.IQApp = { render, state: () => run };
 render();
 })();
 </script>
+
+<script>
+(function(){
+  function bust(){
+    try{ if(navigator.serviceWorker&&navigator.serviceWorker.getRegistrations){ navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){try{r.unregister()}catch(e){}})}); } }catch(e){}
+    try{ if(window.caches&&caches.keys){ caches.keys().then(function(ks){ks.forEach(function(k){try{caches.delete(k)}catch(e){}})}); } }catch(e){}
+    setTimeout(function(){ try{ location.replace(location.pathname + '?fresh=' + Date.now() + '#/'); }catch(e){ location.reload(); } }, 400);
+  }
+  window.IQRecover = bust;
+  try{
+    if('serviceWorker' in navigator){
+      var hadController = !!navigator.serviceWorker.controller;
+      navigator.serviceWorker.addEventListener('controllerchange', function(){
+        if(!hadController) return;
+        var done=false; try{ done = sessionStorage.getItem('iqUpdated')==='1'; }catch(e){}
+        if(done) return;
+        try{ sessionStorage.setItem('iqUpdated','1'); }catch(e){}
+        location.reload();
+      });
+    }
+  }catch(e){}
+  setTimeout(function(){
+    var a=document.getElementById('app');
+    if(!a || a.children.length) return;
+    a.innerHTML = '<div class="wrap" style="padding:28px 20px;max-width:560px;margin:0 auto"><h2 style="margin:0 0 10px">IQ Master did not start</h2><p style="opacity:.85;line-height:1.6">This is almost always an old saved copy in the browser. Tap the button to load the newest version. If it still shows this, close the tab and open the link again.</p><p style="margin-top:18px"><button class="btn" id="iqfix">Load the newest version</button></p></div>';
+    var b=document.getElementById('iqfix'); if(b){ b.onclick=bust; }
+  }, 3000);
+})();
+</script>
 <script>if("serviceWorker" in navigator&&/^https?:/.test(location.protocol))navigator.serviceWorker.register("sw.js").catch(function(){});</script>
 </body>
 </html>
