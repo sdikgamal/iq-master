@@ -165,10 +165,12 @@ input,select{font:inherit;color:var(--text);background:var(--bg2);border:1px sol
   }
   window.onerror=function(m,src,line,col,err){ banner((err&&err.message)||m); return false; };
   try{ window.addEventListener('unhandledrejection',function(e){ banner((e.reason&&e.reason.message)||e.reason); }); }catch(e){}
-  setTimeout(function(){
-    var a=document.getElementById('app');
-    if(!a||!a.children.length) banner('The app did not run. Tap Reload, or open this link in Chrome.');
-  },3500);
+  var tries=0, iv=setInterval(function(){
+    var a=document.getElementById('app'), m=document.getElementById('bootmsg');
+    tries++;
+    if(a&&a.children.length){ if(m&&m.parentNode) m.parentNode.removeChild(m); clearInterval(iv); return; }
+    if(tries>=12){ clearInterval(iv); banner('The app did not run. If your browser is blocking scripts for this site, allow them, or open the link in another browser.'); }
+  },300);
   setTimeout(function(){
     var a=document.getElementById('app'), d=document.getElementById('iqerr');
     if(a&&a.children.length&&d) d.parentNode.removeChild(d);
@@ -177,6 +179,7 @@ input,select{font:inherit;color:var(--text);background:var(--bg2);border:1px sol
 </script>
 
 <a class="skip" href="#main">Skip to content</a>
+<div id="bootmsg" style="position:relative;z-index:9998;margin:0;padding:14px 16px;background:#1b1b3a;color:#e8e8ff;font:15px/1.5 system-ui,sans-serif;border-bottom:1px solid #3b3b6b">Loading IQ Master. If this message stays on screen, your browser is blocking scripts for this site: allow scripts for sdikgamal.github.io in your browser settings, or open the link in another browser. <a href="" style="color:#a9b4ff">Reload</a></div>
 <div id="app"></div>
 <noscript>IQ Master needs JavaScript.</noscript>
 <script>window.I18N = {
