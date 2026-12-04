@@ -1085,7 +1085,8 @@ function migrateStore() {
   h.forEach(a => { if (a.bankv !== BANKV) { migrateAttempt(a); ch = true; } });
   if (ch) LS.set('iq_history', h);
   const pr = LS.get('iq_progress', null);
-  if (pr && pr.bankv !== BANKV) { migrateAttempt(pr); LS.set('iq_progress', pr); }
+  if (pr && !validProgress(pr)) dropProgress();
+  else if (pr && pr.bankv !== BANKV) { migrateAttempt(pr); LS.set('iq_progress', pr); }
 }
 migrateStore();
 const Adm = window.IQAdminFactory({ t, L, esc, ic, shell: (...a) => shell(...a), toast, diffChip: x => diffChip(x), allCustom, loadCustom, cats, B, LS, render: () => render() });
@@ -1137,14 +1138,17 @@ function testCard(x) {
   return `<div class="tw"><button class="fav ${f ? 'on' : ''}" data-fav="${x.id}" aria-pressed="${f}" aria-label="${f ? t('fav_del') : t('fav_add')}" title="${f ? t('fav_del') : t('fav_add')}">${ic('heart')}</button><a class="card" href="#/test/${x.id}">${cico(x.cat)}<h3>${esc(L(x.title))}</h3><p>${esc(L(x.desc))}</p>
   <div class="chips">${diffChip(x.diff)}<span class="chip">${ic('clock')}${x.minutes} ${t('minutes')}</span><span class="chip">${x.n} ${qWord(x.n)}</span></div></a></div>`;
 }
+function validProgress(pr) { return !!(pr && pr.testId && Array.isArray(pr.qids) && pr.qids.length && pr.answers && typeof pr.answers === 'object'); }
+function dropProgress() { try { localStorage.removeItem('iq_progress'); } catch (e) {} }
 function resumeBanner() {
   const pr = LS.get('iq_progress', null); if (!pr) return '';
+  if (!validProgress(pr)) { dropProgress(); return ''; }
   const td = B.TESTS.find(x => x.id === pr.testId); if (!td) return '';
   return `<div class="banner" role="region"><div><b>${t('resume_title')}</b><div style="color:var(--muted)">${esc(L(td.title))} · ${Object.keys(pr.answers).length}/${pr.qids.length}</div></div><div class="cta"><button class="btn" data-act="resume">${t('resume')}</button><button class="btn ghost" data-act="discard">${t('discard')}</button></div></div>`;
 }
 function bindResume() {
   const r = document.querySelector('[data-act=resume]'), d = document.querySelector('[data-act=discard]');
-  if (r) r.onclick = () => { const pr = LS.get('iq_progress'); startRun(pr.testId, pr); };
+  if (r) r.onclick = () => { const pr = LS.get('iq_progress'); if (validProgress(pr)) startRun(pr.testId, pr); else { dropProgress(); render(); } };
   if (d) d.onclick = () => { localStorage.removeItem('iq_progress'); render(); };
 }
 
@@ -1227,7 +1231,7 @@ function bodyHtml(q, showMem) {
   return `<div class="qbody"><div class="${q.body.mono ? 'mono' : 'big'}">${esc(q.body.text)}</div></div>`;
 }
 function pageRun() {
-  if (!run) { const pr = LS.get('iq_progress'); if (pr) { startRunQuiet(pr); } else return go('/tests'); }
+  if (!run) { const pr = LS.get('iq_progress'); if (validProgress(pr)) { startRunQuiet(pr); } else { dropProgress(); return go('/tests'); } }
   stopTimers(); drawQ(false);
   if (run.timed) { timerH = setInterval(() => { const left = limitMs() - elapsedNow(); const tm = document.getElementById('tm'); if (tm) { tm.textContent = fmtTime(left); tm.parentElement.classList.toggle('low', left < 60000); } if (left <= 0) { finish(true); } }, 500); }
 }
