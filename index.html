@@ -1418,11 +1418,18 @@ render();
       });
     }
   }catch(e){}
+  function wipe(){
+    try{ localStorage.clear(); }catch(e){}
+    try{ if(window.indexedDB&&indexedDB.databases){ indexedDB.databases().then(function(dbs){dbs.forEach(function(d){try{indexedDB.deleteDatabase(d.name)}catch(e){}})}); } }catch(e){}
+    setTimeout(function(){ try{ location.replace(location.pathname + '?fresh=' + Date.now() + '#/'); }catch(e){ location.reload(); } }, 500);
+  }
+  window.IQWipe = wipe;
   setTimeout(function(){
     var a=document.getElementById('app');
     if(!a || a.children.length) return;
-    a.innerHTML = '<div class="wrap" style="padding:28px 20px;max-width:560px;margin:0 auto"><h2 style="margin:0 0 10px">IQ Master did not start</h2><p style="opacity:.85;line-height:1.6">This is almost always an old saved copy in the browser. Tap the button to load the newest version. If it still shows this, close the tab and open the link again.</p><p style="margin-top:18px"><button class="btn" id="iqfix">Load the newest version</button></p></div>';
+    a.innerHTML = '<div class="wrap" style="padding:28px 20px;max-width:560px;margin:0 auto"><h2 style="margin:0 0 10px">IQ Master did not start</h2><p style="opacity:.85;line-height:1.6">An old saved copy is blocking the app. Tap the first button to load the newest version. If that does not fix it, tap the second one to clear this device\'s saved IQ Master data and start fresh.</p><p style="margin-top:18px"><button class="btn" id="iqfix">Load the newest version</button></p><p style="margin-top:12px"><button class="btn" id="iqwipe" style="background:transparent;border:1px solid currentColor">Clear saved data and reload</button></p></div>';
     var b=document.getElementById('iqfix'); if(b){ b.onclick=bust; }
+    var w=document.getElementById('iqwipe'); if(w){ w.onclick=wipe; }
   }, 3000);
 })();
 </script>
